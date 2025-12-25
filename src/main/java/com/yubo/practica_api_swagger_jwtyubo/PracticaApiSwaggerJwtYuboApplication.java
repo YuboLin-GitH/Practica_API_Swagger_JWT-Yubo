@@ -21,7 +21,7 @@ public class PracticaApiSwaggerJwtYuboApplication {
 	La clase interna WebSecurityConfig, decorada con @EnableWebSecurity y @Configuration,
 	nos permite especificar la configuración de acceso a los recursos publicados.
 	En este caso se permiten todas las llamadas al controlador /user, y al directorio categoria
-	pero el resto de las llamadas requieren autenticación.
+	-pero el resto de las llamadas requieren autenticación.
 	 */
     @EnableWebSecurity
     @Configuration
